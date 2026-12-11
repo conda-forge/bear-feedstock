@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bear
-  version: "4.3.0"
+  version: "4.3.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://github.com/rizsotto/Bear/archive/refs/tags/${{ version }}.tar.gz
-    sha256: 9205e8418445e5f00bf78f34886ac19e7317200fb1a4a18275a772e0a4a8331d
+    sha256: 1d52c381e4b21f78f59c79d9732cae7df65d60c516e418cd193fb6516404a103
 
 build:
   number: 0
